@@ -1,26 +1,54 @@
 @import "tailwindcss";
 
+html {
+  scroll-behavior: smooth;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-bg: #FFFFFF;
+  --color-bg-alt: #F0F3F7;
+  --color-text: #1C1C1F;
+  --color-text-secondary: #555555;
+  --color-cta: #00E5FF;
+  --color-aura: #D9CBF2;
+  --color-accent: #3B429F;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@theme {
+  --color-bg: var(--color-bg);
+  --color-bg-alt: var(--color-bg-alt);
+  --color-text: var(--color-text);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-cta: var(--color-cta);
+  --color-aura: var(--color-aura);
+  --color-accent: var(--color-accent);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-inter), sans-serif;
+  --font-heading: var(--font-space-grotesk), sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-text);
+}
+
+.glow {
+  box-shadow: 0 0 25px color-mix(in srgb, var(--color-cta) 45%, transparent), 
+              0 0 50px color-mix(in srgb, var(--color-aura) 35%, transparent);
+}
+
+.glow-sm {
+  box-shadow: 0 0 12px color-mix(in srgb, var(--color-cta) 40%, transparent), 
+              0 0 25px color-mix(in srgb, var(--color-aura) 30%, transparent);
+}
+
+.glow-lg {
+  box-shadow: 0 0 40px color-mix(in srgb, var(--color-cta) 55%, transparent), 
+              0 0 80px color-mix(in srgb, var(--color-aura) 45%, transparent);
 }
