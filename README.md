@@ -161,3 +161,4 @@ O projeto chegou à identidade visual e à estrutura de seções pedidas pela at
 Com mais tempo, o ideal seria prototipar a cena 3D isoladamente (fora do projeto principal, sem pressão de prazo) antes de integrá-la à Hero, ou reservar um orçamento de créditos específico só para essa parte — sabendo de antemão que ela tem mais chance de gerar retrabalho do que o restante da landing page.
 
 # Site
+- https://aura-landing-page-alpha.vercel.app/
